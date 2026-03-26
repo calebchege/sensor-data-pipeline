@@ -1,0 +1,11 @@
+# Generated data files
+sensor_log.csv
+sensor_clean.csv
+report.txt
+sensor_analysis.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
